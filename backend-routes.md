@@ -9,7 +9,10 @@
 * DELETE /api/session - log out
 ### listings
 * GET /api/listings - returns listings based on search (using params)
-* GET /api/listings/:id - returns listing
+* GET /api/listings/:id - returns single listing
+* POST /api/listings - create listing
+* PATCH /api/listings/:id - edits listing
+* DELETE /api/listings/:id - deletes listing
 ### bookings
 * POST /api/listings/:listing_id/bookings - creates booking for a listing
 * DELETE /api/bookings/:listing_id - deletes booking
