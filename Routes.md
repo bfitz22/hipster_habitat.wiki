@@ -1,3 +1,11 @@
+# Frontend Routes
+* `/` - home page
+* `/login` 
+* `/signup`
+* `/discover` - listings index page
+* `/listings/:listingId` - listings show page with reviews
+* `users/:userId` - user profile page
+
 # Backend Routes
 ## HTML
 * GET / StaticPagesController#root
