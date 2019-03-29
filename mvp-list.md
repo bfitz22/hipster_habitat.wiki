@@ -4,9 +4,9 @@ HipsterHabitat is a clone of HipCamp where users can book campsites on hosted pr
 1. Hosting on Heroku (03/26/2019)
 
 2. New account creation, login, and guest/demo login (03/27/2019, 2 days)
-- [ ] Users can sign up, sign in, log out
-- [ ] Users can use a demo login to try the site
-- [ ] Users can't use certain features without logging in (book listings, post reviews, post listings)
+- [x] Users can sign up, sign in, log out
+- [x] Users can use a demo login to try the site
+- [x] Users can't use certain features without logging in (book listings, post reviews, post listings)
 
 3. Listings(03/29/2019, 2 days)
 - [ ] Users can view a list of listings even if not logged in
