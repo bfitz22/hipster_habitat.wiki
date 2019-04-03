@@ -9,7 +9,7 @@ HipsterHabitat is a clone of HipCamp where users can book campsites on hosted pr
 - [ ] Users can't use certain features without logging in (book listings, post reviews, post listings)
 
 3. Listings(03/29/2019, 2 days)
-- [ ] Users can view a list of listings even if not logged in
+- [x] Users can view a list of listings even if not logged in
 - [ ] Users can search for listings by title
 - [ ] Users can filter search results based on price, location, amenities, and/or activities (Bonus)
 - [ ] Users can create listings available to other users for booking (Bonus)
