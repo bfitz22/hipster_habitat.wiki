@@ -29,7 +29,7 @@
 |`timestamps`|datetime|not null|
  * index on `[id, host_id]`
 
-## bookings
+## appointments
 |column name|data type|details|
 |:-|:-|:-|
 |`id`|integer|not null, primary key|
