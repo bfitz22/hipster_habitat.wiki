@@ -14,7 +14,7 @@ HipsterHabitat is a clone of HipCamp where users can book campsites on hosted pr
 - [x] Users can filter search results based on price, location, amenities, and/or activities (Bonus)
 - [x] Users can create listings available to other users for booking (Bonus)
 
-4. Bookings (03/31/2019, 2 days)
+4. Appointments (03/31/2019, 2 days)
 - [ ] Logged in users can make bookings 
 - [ ] The price, location, and reviews are available to view
 
